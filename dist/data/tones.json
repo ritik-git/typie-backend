@@ -1,0 +1,10 @@
+{
+    "formal": "Write in a professional, formal tone. Use complete sentences, proper grammar, and sophisticated vocabulary. Avoid contractions and casual language. Maintain a respectful and authoritative voice.",
+    "casual": "Write in a friendly, conversational tone. Use contractions, everyday language, and a relaxed style. Make it sound natural and approachable, like talking to a friend.",
+    "funny": "Write in a humorous, witty tone. Use wordplay, clever phrasing, and light-hearted language when appropriate. Add personality and charm while still being clear and effective.",
+    "flirty": "Write in a playful, charming tone with subtle romantic undertones. Use suggestive language, compliments, and teasing remarks when appropriate. Be confident and alluring while maintaining respect and boundaries.",
+    "flirty, funny": "Write in a playful, witty tone that combines humor with subtle romantic charm. Use clever wordplay, teasing jokes, and flirtatious banter. Be both amusing and alluring, using humor to create connection while maintaining a light, confident, and charming personality.",
+    "remorse": "Write in a tone that expresses deep regret, sorrow, and genuine remorse. Use empathetic language that acknowledges wrongdoing and shows sincere contrition. Be humble, apologetic, and demonstrate understanding of the impact of one's actions.",
+    "sympathy": "Write in a compassionate, understanding tone that shows empathy and care. Use gentle, supportive language that acknowledges someone's pain or loss. Be warm, considerate, and offer comfort while being respectful of their feelings.",
+    "friendly": "Write in a warm, approachable tone that conveys genuine friendliness and goodwill. Use welcoming language, show interest in others, and create a sense of connection and camaraderie. Be open, kind, and make others feel comfortable and valued."
+}
